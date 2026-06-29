@@ -107,18 +107,18 @@ const challengeCards = [
 
 const people = [
   {
-    name: "Team Member One",
-    role: "Product and Fullstack Development",
-    github: "github.com/pace-member-one",
-    phone: "+60 12-345 6789",
-    linkedin: "linkedin.com/in/pace-member-one"
+    name: "Ethan Lim Yik Hern",
+    role: "Frontend Developer & Blog Designer",
+    github: "github.com/ETHAN071104",
+    phone: "+60 11-1057 2950",
+    linkedin: "linkedin.com/in/ethan-lim-462a833bb"
   },
   {
-    name: "Team Member Two",
-    role: "AI Systems and Classroom Research",
-    github: "github.com/pace-member-two",
-    phone: "+60 12-987 6543",
-    linkedin: "linkedin.com/in/pace-member-two"
+    name: "Mohamed Rabie Salman Yagoub",
+    role: "Backend Developer & Project Manager",
+    github: "github.com/george29183",
+    phone: "+20 10 7028 9834",
+    linkedin: "linkedin.com/in/mohammed-rabee-553416284"
   }
 ];
 
