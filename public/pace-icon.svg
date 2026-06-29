@@ -1,0 +1,49 @@
+<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PACE abstract eye">
+  <defs>
+    <radialGradient id="irisMist" cx="50%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#203f68" stop-opacity="0.62"/>
+      <stop offset="46%" stop-color="#315a86" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="whiteMist" cx="50%" cy="50%" r="68%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96"/>
+      <stop offset="44%" stop-color="#ffffff" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="smoke" x="-35%" y="-55%" width="170%" height="210%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.018 0.04" numOctaves="3" seed="12" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="14" xChannelSelector="R" yChannelSelector="G"/>
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="softCore" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.2"/>
+    </filter>
+  </defs>
+
+  <g opacity="0.96">
+    <path
+      d="M24 82 C58 42 96 35 130 43 C156 49 177 64 196 81 C168 103 139 116 106 113 C72 110 48 100 24 82 Z"
+      fill="url(#whiteMist)"
+      filter="url(#smoke)"
+    />
+    <path
+      d="M36 81 C66 58 95 51 124 56 C146 60 165 70 181 82 C157 98 132 105 104 103 C76 101 55 94 36 81 Z"
+      fill="#ffffff"
+      opacity="0.36"
+      filter="url(#softCore)"
+    />
+    <ellipse cx="109" cy="81" rx="31" ry="28" fill="url(#irisMist)" filter="url(#softCore)"/>
+    <path
+      d="M103 62 C116 72 126 80 136 91 C122 89 111 94 99 103 C105 90 106 77 103 62 Z"
+      fill="#ffffff"
+      opacity="0.58"
+      filter="url(#softCore)"
+    />
+    <path
+      d="M168 38 L174 52 L188 58 L174 64 L168 78 L162 64 L148 58 L162 52 Z"
+      fill="#ffffff"
+      opacity="0.42"
+      filter="url(#softCore)"
+    />
+  </g>
+</svg>
